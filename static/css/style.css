@@ -1,0 +1,204 @@
+/* ========== إعدادات عامة ========== */
+body {
+    font-family: Arial, sans-serif;
+    background: #f0f2f5; /* خلفية رمادية فاتحة */
+    color: #333;
+    margin: 0;
+    padding: 0;
+}
+
+a {
+    text-decoration: none;
+}
+
+/* ========== الرأس والقوائم ========== */
+header {
+    background: #3498db; /* أزرق رئيسي */
+    color: #fff;
+    padding: 15px 20px;
+    text-align: center;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 28px;
+}
+
+nav a {
+    color: #ecf0f1;
+    margin: 0 12px;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: #f1c40f; /* تأثير عند المرور */
+}
+
+/* ========== الحاويات (Forms, Dashboard) ========== */
+.container, .admin-dashboard {
+    max-width: 450px;
+    margin: 40px auto;
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+/* Dashboard أكبر */
+.admin-dashboard {
+    max-width: 800px;
+}
+
+/* ========== العناوين ========== */
+h2 {
+    text-align: center;
+    color: #2c3e50;
+    margin-bottom: 20px;
+}
+
+h3 {
+    color: #2c3e50;
+}
+
+/* ========== النماذج ========== */
+label {
+    display: block;
+    margin-top: 12px;
+    font-weight: bold;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"] {
+    width: 100%;
+    padding: 12px;
+    margin-top: 6px;
+    border: 1px solid #bdc3c7;
+    border-radius: 8px;
+    box-sizing: border-box;
+    transition: all 0.3s;
+}
+
+input:focus {
+    border-color: #3498db;
+    outline: none;
+    box-shadow: 0 0 5px rgba(52, 152, 219, 0.5);
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 18px;
+    background: #3498db;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background 0.3s;
+}
+
+button:hover {
+    background: #2980b9;
+}
+
+/* الروابط في النماذج */
+.links {
+    text-align: center;
+    margin-top: 12px;
+}
+
+.links a {
+    color: #3498db;
+    margin: 0 6px;
+    transition: color 0.3s;
+}
+
+.links a:hover {
+    color: #2980b9;
+}
+
+/* ========== الشعارات ========== */
+.logo {
+    width: 100px;
+    display: block;
+    margin: 10px auto;
+}
+
+/* ========== الجداول في Dashboard ========== */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+table th, table td {
+    border: 1px solid #ccc;
+    padding: 10px;
+    text-align: center;
+}
+
+table th {
+    background-color: #3498db;
+    color: white;
+}
+
+table tr:hover {
+    background-color: #f1f1f1;
+}
+
+/* زر تسجيل الخروج */
+.logout-btn {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 10px 20px;
+    background-color: #e74c3c;
+    color: white;
+    border-radius: 8px;
+    transition: background 0.3s;
+}
+
+.logout-btn:hover {
+    background-color: #c0392b;
+}
+
+/* ========== صفحة الخدمات / المنتجات ========== */
+.products-container {
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 20px;
+}
+
+.products-container h2, .products-container h3 {
+    color: #2c3e50;
+}
+
+.products-container ul {
+    list-style: none;
+    padding: 0;
+}
+
+.products-container li {
+    padding: 6px 0;
+}
+
+/* أيقونات صغيرة بجانب المنتجات (اختياري) */
+.product-icon {
+    width: 20px;
+    vertical-align: middle;
+    margin-left: 5px;
+}
+
+/* ========== تجاوب الموقع (Responsive) ========== */
+@media (max-width: 768px) {
+    .container, .admin-dashboard, .products-container {
+        width: 90%;
+        padding: 20px;
+    }
+
+    nav a {
+        display: block;
+        margin: 8px 0;
+    }
+}

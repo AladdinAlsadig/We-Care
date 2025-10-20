@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>We Care - الرئيسية</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f2f5;
+            margin: 0;
+            padding: 0;
+            text-align: center;
+        }
+        header {
+            background-color: #2980b9;
+            padding: 15px 20px;
+            color: white;
+        }
+        header img.logo {
+            width: 100px;
+            display: block;
+            margin: 0 auto 10px;
+        }
+        header h1 {
+            margin: 0;
+            font-size: 32px;
+        }
+        nav {
+            margin-top: 10px;
+        }
+        nav a {
+            color: white;
+            margin: 0 10px;
+            text-decoration: none;
+            font-weight: bold;
+            padding: 6px 12px;
+            border-radius: 6px;
+            transition: background-color 0.3s;
+        }
+        nav a:hover {
+            background-color: #1f618d;
+        }
+        main {
+            padding: 100px 20px;
+        }
+        h2 {
+            font-size: 28px;
+            margin-bottom: 30px;
+            color: #2980b9;
+        }
+        .btn {
+            display: inline-block;
+            background-color: #f1c40f;
+            color: #2980b9;
+            text-decoration: none;
+            padding: 12px 25px;
+            border-radius: 8px;
+            font-weight: bold;
+            transition: background-color 0.3s;
+        }
+        .btn:hover {
+            background-color: #d4ac0d;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <img src="{{ url_for('static', filename='images/logo.png') }}" alt="Logo" class="logo">
+        <h1>We Care</h1>
+        <nav>
+            <a href="/" class="btn">الرئيسية</a>
+            <a href="/services" class="btn">الخدمات</a>
+            <a href="/contact" class="btn">اتصل بنا</a>
+            <a href="/login" class="btn">تسجيل الدخول</a>
+            <a href="/register" class="btn">تسجيل جديد</a>
+        </nav>
+    </header>
+
+    <main>
+        <h2>أهلاً بك في We Care</h2>
+        <a href="/services" class="btn">عرض المنتجات</a>
+    </main>
+</body>
+</html>

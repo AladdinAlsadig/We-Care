@@ -1,0 +1,67 @@
+{% extends "base.html" %}
+{% block title %}الخدمات{% endblock %}
+
+{% block content %}
+<h2>خدماتنا ومنتجاتنا</h2>
+
+{% for category, items in products.items() %}
+    <h3>{{ category }}</h3>
+    <div class="products-category">
+        {% for item in items %}
+            <div class="product-card">
+                <img src="{{ url_for('static', filename='images/' ~ item.image) }}" alt="{{ item.name }}">
+                <h4>{{ item.name }}</h4>
+                <p>{{ item.description }}</p>
+            </div>
+        {% endfor %}
+    </div>
+{% endfor %}
+
+<style>
+    /* تخطيط المنتجات */
+    .products-category {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 20px;
+        margin-bottom: 30px;
+        justify-content: center;
+    }
+
+    .product-card {
+        background: #fff;
+        padding: 15px;
+        border-radius: 12px;
+        box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        text-align: center;
+        width: 200px;
+        transition: transform 0.2s;
+    }
+
+    .product-card:hover {
+        transform: translateY(-5px);
+    }
+
+    .product-card img {
+        width: 100px;
+        height: 100px;
+        object-fit: contain;
+        margin-bottom: 10px;
+    }
+
+    .product-card h4 {
+        margin: 10px 0 5px;
+        color: #2c3e50;
+    }
+
+    .product-card p {
+        font-size: 14px;
+        color: #555;
+    }
+
+    h3 {
+        color: #3498db;
+        margin-top: 30px;
+        text-align: center;
+    }
+</style>
+{% endblock %}

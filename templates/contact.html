@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>بطاقات الاتصال - Free Zone</title>
+
+    <!-- أيقونات Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <style>
+        :root {
+            --yellow: #f1c40f;
+            --skyblue: #3498db;
+            --green: #2ecc71;
+            --facebook-blue: #3b5998;
+            --whatsapp-green: #25D366;
+            --pink: #ff6b81;
+            --shadow: 0 8px 20px rgba(0,0,0,0.15);
+            --transition: all 0.3s ease;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+        body {
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            min-height: 100vh;
+            padding: 30px 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .header { text-align: center; margin-bottom: 40px; }
+        .header h1 { font-size: 2.5rem; margin-bottom: 10px; position: relative; display: inline-block; }
+        .header h1::after { content: ''; position: absolute; bottom: -10px; right: 50%; transform: translateX(50%); width: 80px; height: 4px; background: var(--skyblue); border-radius: 2px; }
+        .header p { font-size: 1.2rem; color: #555; max-width: 600px; margin: 20px auto 0; line-height: 1.6; }
+
+        .contact-cards { display: flex; flex-wrap: wrap; justify-content: center; gap: 20px; max-width: 1200px; }
+
+        .card {
+            border-radius: 15px;
+            width: 220px;
+            height: 160px;
+            color: white;
+            box-shadow: var(--shadow);
+            text-align: center;
+            font-weight: bold;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            position: relative;
+            overflow: hidden;
+            transition: var(--transition);
+        }
+        .card i { font-size: 2.2rem; margin-bottom: 15px; opacity: 0.9; }
+        .card h3 { font-size: 1.3rem; margin-bottom: 10px; }
+        .card p, .card a { font-size: 1rem; font-weight: normal; opacity: 0.9; }
+        .card a { color: inherit; text-decoration: none; display: inline-block; margin-top: 5px; padding: 5px 10px; border-radius: 20px; background: rgba(255,255,255,0.2); transition: var(--transition); }
+        .card a:hover { background: rgba(255,255,255,0.3); transform: scale(1.05); }
+        .card:hover { transform: translateY(-10px); box-shadow: 0 15px 30px rgba(0,0,0,0.2); }
+
+        .email-card { background: var(--yellow); color: #333; }
+        .phone-card { background: var(--skyblue); }
+        .address-card { background: var(--green); }
+        .facebook-card { background: var(--facebook-blue); }
+        .whatsapp-card { background: var(--whatsapp-green); color: #333; }
+
+        .footer { margin-top: 50px; text-align: center; color: #666; font-size: 0.9rem; }
+
+        @media (max-width: 768px) { .contact-cards { gap: 15px; } .card { width: 100%; max-width: 300px; height: 140px; } .header h1 { font-size: 2rem; } }
+        @media (max-width: 480px) { .header h1 { font-size: 1.8rem; } .header p { font-size: 1rem; } }
+
+    </style>
+</head>
+<body>
+
+    <div class="header">
+        <h1>معلومات الاتصال</h1>
+        <p>تواصل معنا من خلال أي من القنوات التالية، نحن هنا لخدمتك</p>
+    </div>
+
+    <section class="contact-cards">
+        <div class="card email-card">
+            <i class="fas fa-envelope"></i>
+            <h3>البريد الإلكتروني</h3>
+            <p>aladdinalsadig486@gmail.com</p>
+        </div>
+        <div class="card phone-card">
+            <i class="fas fa-phone-alt"></i>
+            <h3>رقم الهاتف</h3>
+            <p>+201142965306</p>
+        </div>
+        <div class="card address-card">
+            <i class="fas fa-map-marker-alt"></i>
+            <h3>العنوان</h3>
+            <p>أمدرمان، السودان</p>
+        </div>
+        <div class="card facebook-card">
+            <i class="fab fa-facebook-f"></i>
+            <h3>فيسبوك</h3>
+            <p><a href="https://www.facebook.com/share/16W586tqjZ/?mibextid=wwXIfr" target="_blank">زيارة الصفحة</a></p>
+        </div>
+        <div class="card whatsapp-card">
+            <i class="fab fa-whatsapp"></i>
+            <h3>واتساب</h3>
+            <p><a href="https://wa.me/201142965306" target="_blank">محادثة على واتساب</a></p>
+        </div>
+    </section>
+
+    <div class="footer">
+        <p>© 2025 جميع الحقوق محفوظة - We Care</p> 
+    </div>
+
+</body>
+</html>

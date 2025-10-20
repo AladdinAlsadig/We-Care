@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>تسجيل الدخول - We Care</title>
+
+<!-- رابط ملف CSS خارجي -->
+<link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+
+<!-- إضافة أيقونات Font Awesome -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+<style>
+    body {
+        background-color: #f0f2f5;
+        font-family: Arial, sans-serif;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        margin: 0;
+    }
+
+    .container {
+        background-color: #ffffff;
+        padding: 40px 30px;
+        border-radius: 12px;
+        box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+        width: 350px;
+        text-align: center;
+    }
+
+    .container h2 {
+        margin-bottom: 25px;
+        color: #333;
+    }
+
+    .input-group {
+        position: relative;
+        margin-bottom: 20px;
+    }
+
+    .input-group input {
+        width: 100%;
+        padding: 10px 10px 10px 35px; /* مساحة للأيقونة */
+        border: 1px solid #ccc;
+        border-radius: 8px;
+        font-size: 14px;
+    }
+
+    .input-group i {
+        position: absolute;
+        top: 50%;
+        left: 10px;
+        transform: translateY(-50%);
+        color: #999;
+        font-size: 16px;
+    }
+
+    .container form button {
+        width: 100%;
+        padding: 12px;
+        background-color: #3498db;
+        color: #fff;
+        border: none;
+        border-radius: 8px;
+        font-size: 16px;
+        font-weight: bold;
+        cursor: pointer;
+        transition: background-color 0.3s;
+    }
+
+    .container form button:hover {
+        background-color: #2980b9;
+    }
+
+    .container .links {
+        margin-top: 15px;
+    }
+
+    .container .links a {
+        text-decoration: none;
+        color: #3498db;
+        font-size: 14px;
+    }
+
+    /* رسالة الخطأ مخفية افتراضياً */
+    .error {
+        display: none;
+        color: red;
+        margin-bottom: 15px;
+    }
+
+    /* عرض الرسالة فقط إذا كان هناك خطأ */
+    {% if error %}
+    .error { display: block; }
+    {% endif %}
+</style>
+</head>
+<body>
+    <div class="container">
+        <h2>تسجيل الدخول</h2>
+
+        <div class="error">{{ error }}</div>
+
+        <form action="/login" method="POST">
+            <div class="input-group">
+                <i class="fa-solid fa-envelope"></i>
+                <input type="email" name="email" placeholder="أدخل بريدك الإلكتروني" required>
+            </div>
+
+            <div class="input-group">
+                <i class="fa-solid fa-lock"></i>
+                <input type="password" name="password" placeholder="أدخل كلمة المرور" required>
+            </div>
+
+            <button type="submit">تسجيل الدخول</button>
+        </form>
+
+        <div class="links">
+            <a href="/forgot-password">نسيت كلمة المرور؟</a> | 
+            <a href="/register">تسجيل مستخدم جديد</a>
+        </div>
+    </div>
+</body>
+
+</html>
